@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "Port": 8080,
+    "AliasPort": 443,
+    "RedirPort": 0,
+    "WANOnly": true,
+    "LANOnly": false,
+    "allowLoginToken": true,
+    "newAccounts": true
+  },
+  "domains": {
+    "": {
+      "title": "My MeshCentral Server",
+      "newAccounts": true
+    }
+  }
+}
